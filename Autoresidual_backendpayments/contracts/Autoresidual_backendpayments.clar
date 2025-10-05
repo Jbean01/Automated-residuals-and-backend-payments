@@ -263,7 +263,6 @@
     (ok claimable)
   )
 )
-
 ;; Claim backend payment
 (define-public (claim-backend-payment (project-id uint))
   (let
