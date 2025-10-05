@@ -28,7 +28,6 @@
     is-active: bool
   }
 )
-
 ;; Residual Recipients (actors, creators, contributors)
 (define-map residual-recipients
   { project-id: uint, recipient: principal }
