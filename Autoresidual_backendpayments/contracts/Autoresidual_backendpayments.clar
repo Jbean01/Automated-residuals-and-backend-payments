@@ -364,7 +364,6 @@
     )
   )
 )
-
 ;; Withdraw claimable balance
 (define-public (withdraw-balance)
   (let
