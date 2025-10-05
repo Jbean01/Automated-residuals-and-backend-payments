@@ -56,7 +56,6 @@
     distributed: bool
   }
 )
-
 ;; Payment schedules
 (define-map payment-schedules
   { schedule-id: uint }
