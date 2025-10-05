@@ -307,7 +307,6 @@
     )
   )
 )
-
 ;; Helper function to calculate unclaimed residuals
 (define-private (calculate-unclaimed-residuals 
   (project-id uint) 
