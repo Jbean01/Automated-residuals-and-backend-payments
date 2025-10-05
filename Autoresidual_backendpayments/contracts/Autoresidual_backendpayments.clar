@@ -209,7 +209,6 @@
     (ok true)
   )
 )
-
 ;; Distribute payments for a specific period
 (define-public (distribute-period-payments (project-id uint) (period uint))
   (let
