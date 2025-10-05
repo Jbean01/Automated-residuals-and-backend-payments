@@ -69,7 +69,6 @@
     is-active: bool
   }
 )
-
 ;; Claimable balances
 (define-map claimable-balances
   { recipient: principal }
