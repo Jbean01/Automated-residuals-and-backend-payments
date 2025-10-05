@@ -180,7 +180,6 @@
     (ok true)
   )
 )
-
 ;; Record revenue for a project
 (define-public (record-revenue (project-id uint) (amount uint))
   (let
