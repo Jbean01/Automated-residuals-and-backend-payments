@@ -410,7 +410,6 @@
     (ok new-schedule-id)
   )
 )
-
 ;; Execute scheduled payment
 (define-public (execute-scheduled-payment (schedule-id uint))
   (let
