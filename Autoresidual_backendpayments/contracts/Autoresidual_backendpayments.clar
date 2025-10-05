@@ -48,7 +48,6 @@
     last-claim-period: uint
   }
 )
-
 ;; Revenue tracking per period
 (define-map period-revenue
   { project-id: uint, period: uint }
