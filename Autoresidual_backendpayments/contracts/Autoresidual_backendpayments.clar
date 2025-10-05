@@ -228,7 +228,6 @@
     (ok true)
   )
 )
-
 ;; Claim residual payments
 (define-public (claim-residual-payment (project-id uint))
   (let
